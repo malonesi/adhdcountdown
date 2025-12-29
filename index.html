@@ -1,0 +1,27 @@
+<div class="container">
+    <div id="title" contenteditable="true">Minha Meta</div>
+
+    <div class="countdown">
+        <div class="time-block">
+            <span class="number" id="days">00</span>
+            <span class="label">Dias</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="time-block">
+            <span class="number" id="hours">00</span>
+            <span class="label">Hrs</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="time-block">
+            <span class="number" id="minutes">00</span>
+            <span class="label">Min</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="time-block">
+            <span class="number" id="seconds">00</span>
+            <span class="label">Seg</span>
+        </div>
+    </div>
+
+    <input type="date" id="target-date" onchange="updateTarget()">
+</div>
